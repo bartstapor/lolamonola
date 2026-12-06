@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fundacja Rasowy Kundel – psy do adopcji i profilaktyka bezdomności (wersja demo)</title>
+<meta name="description" content="Fundacja Rasowy Kundel z Piaseczna od 2015 roku ratuje psy i finansuje kastracje w polskich gminach. Psy do adopcji, kampania Pies to przywilej, wsparcie BLIKiem i przelewem.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://rasowykundel.pl/">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fundacja Rasowy Kundel – Pies to przywilej">
+<meta property="og:description" content="Ratujemy psy i finansujemy kastracje w polskich gminach. Cel: puste schroniska. Poznaj psy do adopcji i wesprzyj nas BLIKiem.">
+<meta property="og:image" content="https://lolamonola.com/rasowykundel/img/hero-pies.webp">
+<meta property="og:url" content="https://lolamonola.com/rasowykundel/">
+<meta name="theme-color" content="#f07b1e">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NGO","name":"Fundacja Rasowy Kundel","url":"https://rasowykundel.pl/","logo":"https://lolamonola.com/rasowykundel/img/logo.webp","foundingDate":"2015-03-04","email":"kontakt@rasowykundel.pl","telephone":"+48502507466","address":{"@type":"PostalAddress","streetAddress":"ul. 1 Maja 21/19","postalCode":"05-500","addressLocality":"Piaseczno","addressCountry":"PL"},"sameAs":["https://www.facebook.com/RasowyKundel","https://www.instagram.com/fundacjarasowykundel/"],"identifier":"KRS 0000546502"}
+</script>
+<style>
+:root{--or:#f07b1e;--orD:#b9530a;--ink:#1f1a16;--mute:#5f564e;--sand:#fdf3e8;--line:#ecdccb;--bg:#fff;--teal:#1f6f6a;--r:18px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--orD)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,68px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin-bottom:14px}
+h3{font-size:20px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 14px;max-width:66ch}
+.w{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--or);background:var(--or);color:#1f1a16;cursor:pointer}
+.btn:hover{background:#ff8f35}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--sand)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.demo{background:var(--ink);color:#fff;font-size:14px;padding:8px max(4vw,16px);text-align:center}
+.demo a{color:#ffc58f}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:18px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;line-height:1.1;flex:none}
+.brand img{width:48px;height:48px;border-radius:50%}
+.brand small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+nav.main{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav.main a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px}
+nav.main a:hover{background:var(--sand)}
+.bar .btn{flex:none;min-height:44px;padding:8px 18px}
+@media(max-width:900px){.bar{flex-wrap:wrap;gap:6px 12px;padding-block:8px}nav.main{order:3;width:100%;margin-left:0}.bar .btn{margin-left:auto}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(36px,6vw,80px)}
+.hero .lead{margin:18px 0 26px}
+.hero-pic{position:relative;aspect-ratio:1/1}
+.hero-pic img{position:relative;width:100%;height:100%;object-fit:contain}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero-pic{max-width:360px;margin:0 auto;order:-1}}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:8px}
+@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fig{background:var(--sand);border-radius:var(--r);padding:16px 18px}
+.fig b{display:block;font-size:clamp(28px,3vw,38px);font-weight:800;line-height:1.05;white-space:nowrap}
+.fig span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.sand .fig{background:#fff}
+.dogs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;margin-top:24px}
+.dog{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.dog .ph{aspect-ratio:4/3;background:var(--sand);display:grid;place-items:center;color:var(--mute);font-size:14px;text-align:center}
+.dog .ph img{width:100%;height:100%;object-fit:cover}
+.dog .ph svg{width:84px;height:84px;margin:0 auto 8px;fill:var(--or)}
+.dog .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--sand);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600;white-space:nowrap}
+.dog .row{margin-top:auto;padding-top:8px}
+.empty{background:#fff;border:2px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:28px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border-radius:var(--r);padding:16px;font-size:15.5px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--or);font-weight:800;margin-bottom:8px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.small{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.sand .card{border-color:transparent}
+.card.hot{background:var(--or);border-color:var(--or)}
+.big{font-size:clamp(24px,2.6vw,30px);font-weight:800;letter-spacing:-.01em;margin:6px 0;overflow-wrap:anywhere}
+.copy{font:inherit;font-size:14px;font-weight:700;border:2px solid var(--ink);background:transparent;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.copy.ok{background:var(--ink);color:#fff}
+.meter{height:14px;border-radius:999px;background:#fff;overflow:hidden;margin:10px 0 6px;border:1px solid var(--line)}
+.meter i{display:block;height:100%;background:var(--or)}
+.photo{border-radius:var(--r);overflow:hidden}
+.photo img{width:100%;height:auto}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+ul.ok{list-style:none;padding:0;margin:0 0 14px}
+ul.ok li{padding-left:28px;position:relative;margin-bottom:8px}
+ul.ok li::before{content:"";position:absolute;left:4px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--or)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.tabs button{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--ink);background:#fff;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+form{background:#fff;border-radius:var(--r);padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 20px}
+form .full{grid-column:1/-1}
+@media(max-width:640px){form{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #cdbfb1;border-radius:12px;background:#fff;color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.chk input{width:22px;height:22px;flex:none;margin-top:2px}
+.err{color:#b3261e;font-size:14px;margin-top:4px;min-height:0}
+.done{grid-column:1/-1;background:var(--sand);border-radius:12px;padding:16px 18px}
+[hidden]{display:none!important}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:22px}
+.news time{font-size:14px;color:var(--mute);font-weight:600}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.vid{aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:var(--ink);color:#fff;position:relative}
+.vid button{all:unset;cursor:pointer;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:18px;background:linear-gradient(160deg,#3a2b20,#1f1a16)}
+.vid button:focus-visible{outline:3px solid var(--or);outline-offset:-3px}
+.vid .pl{position:absolute;top:50%;left:50%;width:64px;height:64px;margin:-40px 0 0 -32px;border-radius:50%;background:var(--or);display:grid;place-items:center}
+.vid .pl::after{content:"";border-left:20px solid #1f1a16;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.vid b{font-size:16.5px;line-height:1.3}
+.vid small{font-size:13px;opacity:.8}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+footer{background:var(--ink);color:#f3ede6;padding:56px 0 32px}
+footer a{color:#ffc58f}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+footer h3{font-size:17px;margin-bottom:10px}
+footer p{font-size:15.5px}
+.nowrap{white-space:nowrap}
+</style>
+</head>
+<body>
+
+<div class="demo" role="note">Propozycja nowej strony dla Fundacji Rasowy Kundel – wersja demonstracyjna. Oficjalna strona: <a href="https://rasowykundel.pl/">rasowykundel.pl</a></div>
+
+<header class="top">
+<div class="w bar">
+<a class="brand" href="#start"><img src="img/logo.webp" alt="Logo Fundacji Rasowy Kundel: rysunek psa" width="48" height="48"><span>Fundacja Rasowy Kundel<small>Piaseczno, od 2015 roku</small></span></a>
+<nav class="main" aria-label="Menu główne">
+<a href="#adopcja">Psy do adopcji</a><a href="#wesprzyj">Wesprzyj</a><a href="#kampania">Pies to przywilej</a><a href="#zglos-sie">Zgłoś się</a><a href="#o-nas">O nas</a><a href="#kontakt">Kontakt</a>
+</nav>
+<a class="btn" href="#wesprzyj">Wesprzyj nas</a>
+</div>
+</header>
+
+<main id="start">
+
+<section class="w hero">
+<div>
+<h1>Pies to przywilej. Naszym celem są puste schroniska.</h1>
+<p class="lead">Od 2015 roku ratujemy porzucone i skrzywdzone psy, szukamy im domów i finansujemy kastracje zwierząt w polskich gminach, żeby bezdomnych zwierząt po prostu nie przybywało.</p>
+<div class="row">
+<a class="btn" href="#adopcja">Poznaj psy do adopcji</a>
+<a class="btn ghost" href="#wesprzyj">Wesprzyj BLIKiem</a>
+</div>
+</div>
+<div class="hero-pic"><img src="img/hero-pies.webp" alt="Brązowy pies w obroży siedzi i patrzy w obiektyw" width="860" height="708" fetchpriority="high"></div>
+</section>
+
+<section class="w" aria-label="Fundacja w liczbach" style="padding-bottom:clamp(40px,6vw,72px)">
+<div class="figs">
+<div class="fig"><b>400</b><span>zwierząt wykastrowanych i zaczipowanych w 1. edycji kampanii</span></div>
+<div class="fig"><b>29</b><span>gmin objętych programem</span></div>
+<div class="fig"><b>167 tys. zł</b><span>zebranych w 1. edycji „Pies to przywilej”</span></div>
+<div class="fig"><b>98%</b><span>poleceń na Facebooku (57 opinii)</span></div>
+</div>
+</section>
+
+<section class="sec sand" id="adopcja">
+<div class="w">
+<h2>Psy do adopcji</h2>
+<p class="lead">Te psy czekają teraz na swój dom. Kliknij „Chcę adoptować”, żeby wypełnić krótką ankietę.</p>
+<div class="dogs" id="dogs"></div>
+<h3 style="margin-top:44px">Jak wygląda adopcja</h3>
+<ol class="steps">
+<li>Wypełniasz ankietę przedadopcyjną na tej stronie.</li>
+<li>Oddzwaniamy w ciągu kilku dni i opowiadamy o psie.</li>
+<li>Poznajesz psa na spacerze w domu tymczasowym.</li>
+<li>Podpisujemy umowę adopcyjną, a pies jedzie do domu.</li>
+<li>Zostajemy w kontakcie i pomagamy po adopcji.</li>
+</ol>
+<p class="small" style="margin-top:14px">Przebieg adopcji do potwierdzenia przez fundację. Wolisz porozmawiać? Zadzwoń: <a href="tel:+48502507466" class="nowrap">502 507 466</a>.</p>
+<div id="found-wrap" hidden><h3 style="margin-top:40px">Znalazły dom</h3><div class="dogs" id="found"></div></div>
+</div>
+</section>
+
+<section class="sec" id="wesprzyj">
+<div class="w">
+<h2>Wesprzyj nas w minutę</h2>
+<p class="lead">Wszystkie wpłaty idą na leczenie psów pod naszą opieką i na kastracje zwierząt w gminach, gdzie bezdomność rodzi się najczęściej.</p>
+<div class="pay">
+<div class="card hot"><h3>BLIK na telefon</h3><div class="big">502 507 466</div><p>W aplikacji banku wybierz „przelew na telefon”.</p><button class="copy" data-copy="502507466">Kopiuj numer</button></div>
+<div class="card"><h3>Przelew</h3><div class="big" style="font-size:clamp(18px,1.8vw,21px)">24 1750 0012 0000 0000 2837 1977</div><p class="small">BNP Paribas · tytuł: darowizna na cele statutowe<br>IBAN: PL24 1750 0012 0000 0000 2837 1977 · BIC: PPABPLPKXXX</p><button class="copy" data-copy="24175000120000000028371977">Kopiuj numer konta</button></div>
+<div class="card"><h3>1,5% podatku</h3><div class="big">KRS 0000546502</div><p>Wpisz numer KRS w zeznaniu PIT. Ciebie to nic nie kosztuje.</p><button class="copy" data-copy="0000546502">Kopiuj KRS</button></div>
+<div class="card"><h3>Zrzutka i PayPal</h3><p>Wpłać na zbiórkę „Pies to przywilej” albo przez PayPal na adres <b>rasowykundel@gmail.com</b>.</p><div class="row"><a class="btn" href="https://zrzutka.pl/piestoprzywilej">Wpłać na zrzutkę</a></div></div>
+</div>
+<div class="two" style="margin-top:36px">
+<div><h3>Stała pomoc</h3><p>Najbardziej pomaga regularne wsparcie, nawet 20 zł miesięcznie. Ustaw w banku zlecenie stałe na powyższy numer konta albo zapytaj o program payroll w swojej firmie.</p></div>
+<div><h3>Inne formy pomocy</h3><ul class="ok"><li>Zostań domem tymczasowym dla psa.</li><li>Kup karmę lub akcesoria z naszej listy potrzeb.</li><li>Kup brelok lub magnes-cegiełkę.</li><li>Postaw naszą puszkę w swoim sklepie lub firmie.</li></ul><a href="#zglos-sie">Zgłoś się przez formularz</a></div>
+</div>
+</div>
+</section>
+
+<section class="sec sand" id="kampania">
+<div class="w two">
+<div>
+<h2>Pies to przywilej: zamiast łatać skutki, zapobiegamy</h2>
+<p>Codziennie pojawiają się nowe zbiórki na porzucone i chore zwierzęta. Dlatego finansujemy kastracje i czipowanie zwierząt właścicielskich w gminach, które same nie dają rady. Każde wykastrowane zwierzę już nigdy nie pomnoży bezdomności.</p>
+<h3>Pierwsza edycja w liczbach</h3>
+<ul class="ok"><li>167 tys. zł zebranych dzięki Wam.</li><li>400 zwierząt: 162 psy i 238 kotów, wszystkie zaczipowane.</li><li>29 gmin, głównie w powiatach grójeckim (mazowieckie) i koneckim (świętokrzyskie).</li></ul>
+<h3>Druga edycja</h3>
+<p>Celem jest objęcie programem 2500 zwierząt i zebranie miliona złotych na Ogólnopolski Fundusz Profilaktyki Bezdomności Psów i Kotów.</p>
+<div class="meter" role="img" aria-label="Zebrano 3% celu"><i style="width:3.2%"></i></div>
+<p class="small">32 165 zł z 1 000 000 zł, 2263 wpłaty (stan z 4.12.2026)</p>
+<div class="row"><a class="btn" href="https://zrzutka.pl/piestoprzywilej">Wesprzyj kampanię</a><a class="btn ghost" href="#zglos-sie">Dołącz jako partner</a></div>
+</div>
+<figure class="photo" style="margin:0"><img src="img/zdjecie-1.webp" alt="Zaśnieżony mural kampanii z napisem Pomaganie ma moc i sylwetką psa z piłką" width="708" height="567" loading="lazy"><figcaption>Mural kampanii „Pomaganie ma moc”.</figcaption></figure>
+</div>
+</section>
+
+<section class="sec" id="zglos-sie">
+<div class="w">
+<h2>Zgłoś się</h2>
+<p class="lead">Jedna krótka ankieta zamiast długiej wymiany wiadomości. Odpowiemy e-mailem lub telefonicznie.</p>
+<div class="tabs" role="tablist" aria-label="Rodzaj zgłoszenia">
+<button role="tab" aria-selected="true" data-t="adopcja" id="t-adopcja">Adopcja</button>
+<button role="tab" aria-selected="false" data-t="dt" id="t-dt">Dom tymczasowy</button>
+<button role="tab" aria-selected="false" data-t="wolo" id="t-wolo">Wolontariat i partnerstwo</button>
+</div>
+<form id="f" novalidate>
+<div><label for="f-imie">Imię i nazwisko</label><input id="f-imie" name="imie" autocomplete="name" required><div class="err" id="e-imie"></div></div>
+<div><label for="f-mail">E-mail</label><input id="f-mail" name="mail" type="email" autocomplete="email" required><div class="err" id="e-mail"></div></div>
+<div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+<div><label for="f-miasto">Miejscowość</label><input id="f-miasto" name="miasto" autocomplete="address-level2" required><div class="err" id="e-miasto"></div></div>
+<div data-only="adopcja"><label for="f-pies">Który pies?</label><select id="f-pies" name="pies"></select></div>
+<div data-only="adopcja dt"><label for="f-dom">Warunki mieszkaniowe</label><select id="f-dom" name="dom"><option>Mieszkanie w bloku</option><option>Dom z ogrodem</option><option>Dom bez ogrodu</option><option>Inne</option></select></div>
+<div data-only="adopcja dt"><label for="f-zwierz">Inne zwierzęta w domu</label><input id="f-zwierz" name="zwierz" placeholder="np. kot, 5 lat"></div>
+<div data-only="adopcja dt"><label for="f-czas">Ile godzin dziennie pies byłby sam?</label><input id="f-czas" name="czas" inputmode="numeric"></div>
+<div data-only="dt"><label for="f-od">Od kiedy możesz przyjąć psa?</label><input id="f-od" name="od" type="date"></div>
+<div data-only="wolo"><label for="f-jak">Jak chcesz pomóc?</label><select id="f-jak" name="jak"><option>Spacery i socjalizacja psów</option><option>Transport</option><option>Grafika, zdjęcia, social media</option><option>Partnerstwo firmy w kampanii</option><option>Inne</option></select></div>
+<div class="full"><label for="f-msg">Napisz kilka słów o sobie</label><textarea id="f-msg" name="msg"></textarea></div>
+<div class="full"><label class="chk"><input type="checkbox" id="f-zgoda" required><span>Zgadzam się na przetwarzanie moich danych przez Fundację Rasowy Kundel w celu odpowiedzi na zgłoszenie.</span></label><div class="err" id="e-zgoda"></div></div>
+<div class="full row"><button class="btn" type="submit">Wyślij zgłoszenie</button></div>
+<div class="done" id="done" hidden role="status"></div>
+</form>
+</div>
+</section>
+
+<section class="sec sand" id="dziekujemy">
+<div class="w two">
+<div>
+<h2>Dziękujemy!</h2>
+<p>Nic z tego nie działoby się bez Was. Dziękujemy darczyńcom, którzy dokonali już 2263 wpłat na drugą edycję kampanii, domom tymczasowym, które na co dzień przygotowują psy do adopcji, wolontariuszom i wszystkim, którzy udostępniają nasze ogłoszenia. Jedno udostępnienie potrafi znaleźć psu dom.</p>
+<p>Gminy, firmy i osoby, które chcą dołączyć do kampanii, zapraszamy do kontaktu przez formularz.</p>
+</div>
+<figure class="photo" style="margin:0"><img src="img/zdjecie-4.webp" alt="Wolontariuszka trzyma na rękach ciemnego szczeniaka" width="860" height="482" loading="lazy"></figure>
+</div>
+</section>
+
+<section class="sec" id="o-nas">
+<div class="w two">
+<figure class="photo" style="margin:0"><img src="img/zdjecie-2.webp" alt="Kobieta przytula małego jasnego psa w ogrodzie" width="860" height="480" loading="lazy"><figcaption>Z jednym z podopiecznych fundacji.</figcaption></figure>
+<div>
+<h2>Nasza historia</h2>
+<p>Wszystko zaczęło się w 2011 roku od adopcji psa o imieniu Szoko z Fundacji Mikropsy. Potem przyszła pomoc w przytulisku PrimaVet w Konstancinie i kilkadziesiąt udanych adopcji. W 2013 roku Rasowy Kundel działał jako oddział Fundacji Mikropsy, a 4 marca 2015 roku sąd zarejestrował Fundację Rasowy Kundel.</p>
+<p>Dziś tworzy ją zespół wolontariuszy i domów tymczasowych, a obok ratowania pojedynczych psów skupiamy się na tym, żeby bezdomnych zwierząt nie przybywało. Działamy w duchu porozumienia bez przemocy: chcemy budować relacje, a nie tylko mieć rację.</p>
+<div class="row"><a class="btn ghost" href="#kontakt">Napisz do nas</a></div>
+</div>
+</div>
+</section>
+
+<section class="sec sand" id="aktualnosci">
+<div class="w">
+<h2>Z życia fundacji</h2>
+<p class="lead">Najświeższe historie publikujemy na bieżąco na Instagramie i Facebooku.</p>
+<div class="news">
+<article class="card"><time datetime="2026-12-01">grudzień 2026</time><h3>Lola szuka domu</h3><p>Codziennie pokazujemy nowe zdjęcia i filmiki Loli, czterokilogramowej suczki z Warszawy.</p><a href="https://www.instagram.com/fundacjarasowykundel/">Zobacz na Instagramie</a></article>
+<article class="card"><time datetime="2026-01-26">styczeń 2026</time><h3>Mietek szuka domu</h3><p>Ogłoszenie o Mietku udostępniliście prawie 600 razy. Tak działa Wasza pomoc.</p><a href="https://www.facebook.com/RasowyKundel">Zobacz na Facebooku</a></article>
+<article class="card"><time datetime="2025-01-14">styczeń 2025</time><h3>Owczarki z Belska Dużego</h3><p>Dwa psy przybłąkały się do sadu w Belsku Dużym i postanowiły, że dalej nie idą. Całą historię opisaliśmy na Facebooku.</p><a href="https://www.facebook.com/RasowyKundel">Zobacz na Facebooku</a></article>
+</div>
+<h3 style="margin-top:44px">Polecane filmy</h3>
+<p class="small">Filmy ładują się z YouTube dopiero po kliknięciu, więc bez Twojej zgody nie zapisują plików cookie.</p>
+<div class="vids" id="vids"></div>
+</div>
+</section>
+
+</main>
+
+<footer id="kontakt">
+<div class="w">
+<div class="fgrid">
+<div><h3>Fundacja Rasowy Kundel</h3><p>ul. 1 Maja 21/19<br>05-500 Piaseczno<br>KRS 0000546502</p></div>
+<div><h3>Kontakt</h3><p><a href="tel:+48502507466">502 507 466</a><br><a href="mailto:kontakt@rasowykundel.pl">kontakt@rasowykundel.pl</a></p></div>
+<div><h3>Konto</h3><p>BNP Paribas<br><span class="nowrap">24 1750 0012 0000 0000 2837 1977</span><br>PayPal: rasowykundel@gmail.com</p></div>
+<div><h3>Obserwuj nas</h3><p><a href="https://www.facebook.com/RasowyKundel">Facebook</a> · 23 tys. osób<br><a href="https://www.instagram.com/fundacjarasowykundel/">Instagram</a> · 6,7 tys. osób</p></div>
+</div>
+<p class="small" style="color:#cfc4b8;margin-top:28px;max-width:none">Wersja demonstracyjna przygotowana jako propozycja dla Fundacji Rasowy Kundel. Formularze nie wysyłają jeszcze danych. Zdjęcia pochodzą z oficjalnej strony fundacji.</p>
+</div>
+</footer>
+
+<script src="psy.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paw='<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="16" rx="6" ry="8"/><ellipse cx="38" cy="16" rx="6" ry="8"/><ellipse cx="50" cy="26" rx="6" ry="8"/></svg>';
+const psy=Array.isArray(window.PSY)?window.PSY:[];
+const card=(p,szuka)=>`<article class="dog"><div class="ph">${p.zdjecie?`<img src="${esc(p.zdjecie)}" alt="${esc(p.imie)}, ${esc(p.plec)} do adopcji" loading="lazy">`:`<div>${paw}Zdjęcia wkrótce, a na razie zajrzyj na Instagram</div>`}</div><div class="bd"><h3>${esc(p.imie)}</h3><div class="tags">${[p.plec,p.waga,p.miasto].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join('')}</div><p>${esc(p.opis)}</p>${szuka?`<div class="row"><a class="btn" href="#zglos-sie" data-pies="${esc(p.imie)}">Chcę adoptować</a>${p.link?`<a class="btn ghost" href="${esc(p.link)}">Więcej zdjęć</a>`:''}</div>`:''}</div></article>`;
+const sz=psy.filter(p=>p.status==='szuka'),zn=psy.filter(p=>p.status==='znalazl');
+document.getElementById('dogs').innerHTML=sz.length?sz.map(p=>card(p,true)).join(''):'<div class="empty">Wszystkie nasze psy mają teraz domy. Zajrzyj na Instagram po nowe ogłoszenia.</div>';
+if(zn.length){document.getElementById('found').innerHTML=zn.map(p=>card(p,false)).join('');document.getElementById('found-wrap').hidden=false}
+const sel=document.getElementById('f-pies');
+sel.innerHTML=sz.map(p=>`<option>${esc(p.imie)}</option>`).join('')+'<option>Jeszcze nie wiem</option>';
+let typ='adopcja';
+const setTyp=t=>{typ=t;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('[data-only]').forEach(el=>el.hidden=!el.dataset.only.split(' ').includes(t));document.getElementById('done').hidden=true};
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>setTyp(b.dataset.t)));
+setTyp('adopcja');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pies]');if(a){setTyp('adopcja');sel.value=a.dataset.pies}});
+const f=document.getElementById('f');
+f.addEventListener('submit',e=>{e.preventDefault();
+const chk=[['imie',v=>v.trim().length>1,'Podaj imię i nazwisko.'],['mail',v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),'Podaj poprawny adres e-mail.'],['miasto',v=>v.trim().length>1,'Podaj miejscowość.']];
+let ok=true;
+for(const[k,fn,msg]of chk){const v=document.getElementById('f-'+k).value,bad=!fn(v);document.getElementById('e-'+k).textContent=bad?msg:'';if(bad&&ok){document.getElementById('f-'+k).focus()}ok=ok&&!bad}
+const z=document.getElementById('f-zgoda').checked;document.getElementById('e-zgoda').textContent=z?'':'Zaznacz zgodę, żebyśmy mogli odpowiedzieć.';ok=ok&&z;
+if(!ok)return;
+const name={adopcja:'ankieta przedadopcyjna',dt:'zgłoszenie domu tymczasowego',wolo:'zgłoszenie wolontariusza lub partnera'}[typ];
+const d=document.getElementById('done');d.textContent=`Dziękujemy! To wersja demonstracyjna, więc ${name} nie została jeszcze wysłana. Na docelowej stronie trafi do arkusza fundacji, a Ty dostaniesz e-mail z potwierdzeniem.`;d.hidden=false;d.scrollIntoView({block:'nearest'})});
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Skopiowano';b.classList.add('ok')}catch(_){b.textContent=b.dataset.copy}setTimeout(()=>{b.textContent=t;b.classList.remove('ok')},2200)}));
+const vids=[['hzQGeg9Thck','Dlaczego nie adoptowałam psa i jak wygląda praca w fundacji dla zwierząt?','Kasia Gandor'],['tILyj5kcmHE','Świadoma adopcja psa','Piesologia'],['vsLbhq3-iz8','Dom Tymczasowy Kasi Gandor','Piesologia']];
+const vb=document.getElementById('vids');
+vb.innerHTML=vids.map(v=>`<div class="vid"><button data-v="${esc(v[0])}" aria-label="Odtwórz film: ${esc(v[1])}"><span class="pl"></span><b>${esc(v[1])}</b><small>${esc(v[2])} · YouTube</small></button></div>`).join('');
+vb.addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;const fr=document.createElement('iframe');fr.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(b.dataset.v)+'?autoplay=1&rel=0';fr.title=b.getAttribute('aria-label');fr.allow='autoplay; encrypted-media; picture-in-picture';fr.allowFullscreen=true;b.replaceWith(fr)});
+}
+</script>
+</body>
+</html>
