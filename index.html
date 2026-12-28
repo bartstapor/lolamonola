@@ -162,7 +162,7 @@
   document.getElementById("meta").textContent =
     `${photos} ${plural(photos,"zdjęcie","zdjęcia","zdjęć")} · ${videos} ${plural(videos,"film","filmy","filmów")} · ${span(first)} – ${span(last)}`;
   const cover = M.find(m => m.id === (window.COVER || "")) || [...M].reverse().find(m => m.type === "image");
-  document.getElementById("avatar").src = window.COVER ? "media/avatar-lola3.webp" : `media/${cover.id}-t.webp`;
+  document.getElementById("avatar").src = window.COVER ? "media/avatar-lola4.webp" : `media/${cover.id}-t.webp`;
 
   // Group by year (newest first)
   const byYear = {};
